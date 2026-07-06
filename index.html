@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta -->
+  <title>CrystalAuto Detailing — Студія преміум-детейлінгу та захисту авто</title>
+  <meta name="description" content="CrystalAuto — сертифікована студія преміум-детейлінгу у Вашому місті. Нанесення кераміки, антигравійної плівки PPF, полірування та хімчистка салону. Гарантія до 10 років." />
+  <meta name="keywords" content="детейлінг, кераміка, PPF плівка, полірування авто, хімчистка салону, захист кузова, CrystalAuto" />
+  <meta name="author" content="CrystalAuto Detailing Studio" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CrystalAuto Detailing — Преміум захист авто" />
+  <meta property="og:description" content="Студія преміум-детейлінгу та реставрації автомобілів. Кераміка, PPF, полірування, хімчистка салону." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23D4AF37'/><text y='.9em' font-size='70' font-family='Arial' font-weight='900' fill='%230a0a0b' x='15'>CA</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Swiper CSS CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="site-header" id="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="CrystalAuto Detailing — головна">
+        <div class="logo-icon" aria-hidden="true">CA</div>
+        <div class="logo-text">
+          <strong>CrystalAuto</strong>
+          <span>Detailing Studio</span>
+        </div>
+      </a>
+
+      <!-- Main Navigation -->
+      <nav class="main-nav" id="main-nav" aria-label="Основна навігація">
+        <!-- Послуги (with dropdown) -->
+        <div class="nav-item">
+          <a href="#services" class="nav-link" aria-haspopup="true">
+            Послуги
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </a>
+          <div class="dropdown" role="menu">
+            <a href="#services" role="menuitem">🔬 Нанесення кераміки</a>
+            <a href="#services" role="menuitem">🛡️ PPF антигравійна плівка</a>
+            <a href="#services" role="menuitem">✨ Професійне полірування</a>
+            <a href="#services" role="menuitem">🧹 Хімчистка салону</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="#why-us" class="nav-link">Чому ми?</a>
+        </div>
+        <div class="nav-item">
+          <a href="#process" class="nav-link">Наші роботи</a>
+        </div>
+        <div class="nav-item">
+          <a href="#faq" class="nav-link">Блог</a>
+        </div>
+        <div class="nav-item">
+          <a href="#footer" class="nav-link">Контакти</a>
+        </div>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Language Switcher -->
+        <div class="lang-switcher" role="group" aria-label="Вибір мови">
+          <button class="lang-btn active" id="lang-ua" aria-pressed="true">UA</button>
+          <button class="lang-btn" id="lang-en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="tel:+380671234567" class="header-phone" aria-label="Зателефонувати нам">
+          +38 (067) 123-45-67
+        </a>
+
+        <button class="btn-call" id="btn-header-call" onclick="document.getElementById('faq').scrollIntoView({behavior:'smooth'})">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+          </svg>
+          Замовити дзвінок
+        </button>
+
+        <!-- Mobile Toggle -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div><!-- /header-inner -->
+  </div><!-- /container -->
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Мобільна навігація">
+  <a href="#services">Послуги</a>
+  <a href="#why-us">Чому ми?</a>
+  <a href="#process">Наші роботи</a>
+  <a href="#faq">Блог / FAQ</a>
+  <a href="#partners">Партнери</a>
+  <a href="#footer">Контакти</a>
+  <a href="tel:+380671234567" style="color: var(--color-gold); margin-top: 12px;">+38 (067) 123-45-67</a>
+</nav>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section class="hero" id="hero" aria-labelledby="hero-heading">
+  <!-- Background image with zoom animation -->
+  <div class="hero-bg" role="img" aria-label="Преміум автомобіль у детейлінг-студії"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-overlay-left" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="hero-content">
+      <!-- Pre-badge -->
+      <div class="hero-badge" aria-label="Понад 5000 задоволених клієнтів">
+        ★ Понад 5 000 задоволених клієнтів
+      </div>
+
+      <!-- H1 -->
+      <h1 id="hero-heading">
+        Студія преміум-<br />
+        <span class="accent">детейлінгу</span> та<br />
+        захисту автомобілів
+      </h1>
+
+      <p class="hero-subtitle">
+        Експертні послуги з догляду за авто: нанесення кераміки, антигравійної плівки (PPF), 
+        професійне полірування та хімчистка салону. Ваш автомобіль заслуговує на найкраще.
+      </p>
+
+      <!-- CTA buttons -->
+      <div class="hero-cta">
+        <a href="#faq" class="btn-primary" id="btn-hero-consult">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.862 9.862 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+          </svg>
+          Отримати консультацію
+        </a>
+        <a href="#services" class="btn-secondary" id="btn-hero-services">
+          Переглянути послуги
+        </a>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="hero-stats" aria-label="Наші досягнення">
+        <div class="hero-stat">
+          <div class="hero-stat-value" data-counter="5000" data-suffix="+">5000+</div>
+          <div class="hero-stat-label">Відновлених авто</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value" data-counter="11" data-suffix=" р">11 р</div>
+          <div class="hero-stat-label">На ринку з 2015</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value" data-counter="10" data-suffix=" р.">10 р.</div>
+          <div class="hero-stat-label">Гарантія покриттів</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value" data-counter="100" data-suffix="%">100%</div>
+          <div class="hero-stat-label">Задоволених клієнтів</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Прокрутити</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES CAROUSEL
+     ============================================================ -->
+<section class="services" id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="services-header reveal">
+      <div class="section-label">Наші послуги</div>
+      <h2 class="section-title" id="services-heading">
+        Повний спектр<br /><span>преміум-детейлінгу</span>
+      </h2>
+      <p class="section-subtitle">
+        Використовуємо лише сертифіковану хімію та матеріали провідних світових брендів. 
+        Кожна робота виконується з ювелірною точністю.
+      </p>
+    </div>
+
+    <!-- Swiper Slider -->
+    <div class="swiper" id="services-swiper">
+      <div class="swiper-wrapper">
+
+        <!-- Card 1: Ceramic Coating -->
+        <div class="swiper-slide">
+          <article class="service-card" id="service-ceramic">
+            <div class="service-card-img">
+              <img src="ceramic_coating.jpg" alt="Нанесення керамічного покриття на автомобіль" loading="lazy" width="400" height="300" />
+              <div class="service-card-img-overlay" aria-hidden="true"></div>
+              <span class="service-card-tag">Популярне</span>
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-card-title">Нанесення керамічних покриттів</h3>
+              <p class="service-card-desc">
+                Захист кузова від подряпин, хімічних реагентів та УФ-опромінення. 
+                Стійкий гідрофобний ефект та бездоганний блиск роками.
+              </p>
+              <a href="#faq" class="service-card-link">
+                Дізнатись більше
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2: PPF Film -->
+        <div class="swiper-slide">
+          <article class="service-card" id="service-ppf">
+            <div class="service-card-img">
+              <img src="ppf_film.jpg" alt="Обклеювання автомобіля антигравійною плівкою PPF" loading="lazy" width="400" height="300" />
+              <div class="service-card-img-overlay" aria-hidden="true"></div>
+              <span class="service-card-tag">Рекомендуємо</span>
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-card-title">Антигравійна плівка PPF</h3>
+              <p class="service-card-desc">
+                Захист кузова від каміння, сколів, подряпин та хімії. 
+                Самовідновлювальна плівка SunTek/LLumar зберігає вигляд авто незмінним.
+              </p>
+              <a href="#faq" class="service-card-link">
+                Дізнатись більше
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3: Polishing -->
+        <div class="swiper-slide">
+          <article class="service-card" id="service-polish">
+            <div class="service-card-img">
+              <img src="polishing.jpg" alt="Професійне полірування автомобіля" loading="lazy" width="400" height="300" />
+              <div class="service-card-img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-card-title">Професійне полірування</h3>
+              <p class="service-card-desc">
+                Відновлення лакофарбового покриття після сколів, павутинок та вицвітання. 
+                Машинне полірування обладнанням Rupes з ефектом «нового авто».
+              </p>
+              <a href="#faq" class="service-card-link">
+                Дізнатись більше
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4: Interior Detailing -->
+        <div class="swiper-slide">
+          <article class="service-card" id="service-interior">
+            <div class="service-card-img">
+              <img src="interior_detailing.jpg" alt="Детейлінг-хімчистка салону автомобіля" loading="lazy" width="400" height="300" />
+              <div class="service-card-img-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-card-title">Детейлінг-хімчистка салону</h3>
+              <p class="service-card-desc">
+                Глибоке очищення шкіри, пластику, тканини та килимів. 
+                Озонування для знищення запахів та бактерій. Відновлення шкіряного оббиття.
+              </p>
+              <a href="#faq" class="service-card-link">
+                Дізнатись більше
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+      </div><!-- /swiper-wrapper -->
+    </div><!-- /swiper -->
+
+    <!-- Swiper Controls -->
+    <div class="swiper-controls">
+      <div id="swiper-pagination" class="swiper-pagination" style="position:static;width:auto;"></div>
+      <button class="swiper-btn" id="swiper-prev" aria-label="Попередній слайд">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      </button>
+      <button class="swiper-btn" id="swiper-next" aria-label="Наступний слайд">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+
+  </div><!-- /container -->
+</section>
+
+<!-- ============================================================
+     WHY CHOOSE US
+     ============================================================ -->
+<section class="why-us" id="why-us" aria-labelledby="why-us-heading">
+  <div class="container">
+    <div class="why-us-header reveal">
+      <div class="section-label">Чому CrystalAuto</div>
+      <h2 class="section-title" id="why-us-heading">Стандарти, які говорять<br /><span>самі за себе</span></h2>
+      <p class="section-subtitle" style="margin: 0 auto;">
+        Ми не просто чистимо авто — ми захищаємо ваші інвестиції та піклуємось про кожну деталь.
+      </p>
+    </div>
+
+    <div class="advantages-grid">
+
+      <!-- Advantage 1 -->
+      <div class="advantage-card reveal reveal-delay-1" id="adv-1">
+        <span class="advantage-num" aria-hidden="true">01</span>
+        <div class="advantage-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+          </svg>
+        </div>
+        <h3 class="advantage-title">Понад 5 000 відновлених авто</h3>
+        <p class="advantage-desc">Досвід роботи з 2015 року. Понад 5 000 автомобілів пройшли через наші руки — від бюджетних до гіперкарів.</p>
+      </div>
+
+      <!-- Advantage 2 -->
+      <div class="advantage-card reveal reveal-delay-2" id="adv-2">
+        <span class="advantage-num" aria-hidden="true">02</span>
+        <div class="advantage-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+          </svg>
+        </div>
+        <h3 class="advantage-title">Сертифіковані майстри</h3>
+        <p class="advantage-desc">Наші спеціалісти мають міжнародні сертифікати Gtechniq Approved Installer та XPEL Certified Installer.</p>
+      </div>
+
+      <!-- Advantage 3 -->
+      <div class="advantage-card reveal reveal-delay-3" id="adv-3">
+        <span class="advantage-num" aria-hidden="true">03</span>
+        <div class="advantage-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+          </svg>
+        </div>
+        <h3 class="advantage-title">Преміальна хімія</h3>
+        <p class="advantage-desc">Використовуємо лише продукцію Koch Chemie, Gtechniq, Gyeon та RUPES — провідних виробників для детейлінгу.</p>
+      </div>
+
+      <!-- Advantage 4 -->
+      <div class="advantage-card reveal reveal-delay-1" id="adv-4">
+        <span class="advantage-num" aria-hidden="true">04</span>
+        <div class="advantage-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h3 class="advantage-title">Охорона 24/7</h3>
+        <p class="advantage-desc">Закриті бокси з цілодобовою охороною, відеонаглядом та системою контролю доступу. Ваше авто завжди під захистом.</p>
+      </div>
+
+      <!-- Advantage 5 -->
+      <div class="advantage-card reveal reveal-delay-2" id="adv-5">
+        <span class="advantage-num" aria-hidden="true">05</span>
+        <div class="advantage-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/>
+          </svg>
+        </div>
+        <h3 class="advantage-title">Пилонепроникні камери</h3>
+        <p class="advantage-desc">Спеціалізовані чисті кімнати для нанесення плівок з контрольованим повітряним середовищем. Нуль пилу — ідеальний результат.</p>
+      </div>
+
+      <!-- Advantage 6 -->
+      <div class="advantage-card reveal reveal-delay-3" id="adv-6">
+        <span class="advantage-num" aria-hidden="true">06</span>
+        <div class="advantage-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+          </svg>
+        </div>
+        <h3 class="advantage-title">Гарантія до 10 років</h3>
+        <p class="advantage-desc">Офіційна письмова гарантія на всі покриття. Кераміка — до 5 років, PPF плівка — до 10 років з безкоштовним обслуговуванням.</p>
+      </div>
+
+    </div><!-- /advantages-grid -->
+  </div>
+</section>
+
+<!-- ============================================================
+     WORK PROCESS
+     ============================================================ -->
+<section class="process" id="process" aria-labelledby="process-heading">
+  <div class="container">
+    <div class="process-header reveal">
+      <div class="section-label">Як ми працюємо</div>
+      <h2 class="section-title" id="process-heading">4 кроки до<br /><span>ідеального авто</span></h2>
+      <p class="section-subtitle" style="margin: 0 auto;">
+        Прозорий процес від першого контакту до передачі автомобіля власнику. 
+        Ніяких сюрпризів, лише результат.
+      </p>
+    </div>
+
+    <div class="process-steps">
+
+      <div class="process-step reveal reveal-delay-1" id="step-1">
+        <div class="process-num" aria-hidden="true">
+          <span class="process-num-digit">01</span>
+          <span class="process-num-icon">🔍</span>
+        </div>
+        <h3 class="process-title">Огляд та консультація</h3>
+        <p class="process-desc">Безкоштовна діагностика стану ЛФП, підбір оптимального комплексу послуг та прозорий кошторис без прихованих платежів.</p>
+      </div>
+
+      <div class="process-step reveal reveal-delay-2" id="step-2">
+        <div class="process-num" aria-hidden="true">
+          <span class="process-num-digit">02</span>
+          <span class="process-num-icon">🚿</span>
+        </div>
+        <h3 class="process-title">Підготовка</h3>
+        <p class="process-desc">Мийка авто у 2 етапи, глибоке очищення кузова за допомогою глини, знежирення поверхонь та захист хромових елементів.</p>
+      </div>
+
+      <div class="process-step reveal reveal-delay-3" id="step-3">
+        <div class="process-num" aria-hidden="true">
+          <span class="process-num-digit">03</span>
+          <span class="process-num-icon">⚙️</span>
+        </div>
+        <h3 class="process-title">Виконання робіт</h3>
+        <p class="process-desc">Полірування, нанесення плівки чи кераміки з суворим дотриманням технологій. Кожен шар перевіряється під спеціальним освітленням.</p>
+      </div>
+
+      <div class="process-step reveal reveal-delay-4" id="step-4">
+        <div class="process-num" aria-hidden="true">
+          <span class="process-num-digit">04</span>
+          <span class="process-num-icon">🏆</span>
+        </div>
+        <h3 class="process-title">Видача авто</h3>
+        <p class="process-desc">Фінальний контроль якості під спеціальним освітленням, інструктаж з догляду та передача ідеального авто з письмовою гарантією.</p>
+      </div>
+
+    </div><!-- /process-steps -->
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ ACCORDION
+     ============================================================ -->
+<section class="faq" id="faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <div class="faq-inner">
+
+      <!-- Aside (sticky on desktop) -->
+      <div class="faq-aside reveal">
+        <div class="section-label">FAQ</div>
+        <h2 class="faq-aside-title" id="faq-heading">
+          Найпоширеніші<br /><span>запитання</span>
+        </h2>
+        <p class="faq-aside-text">
+          Маєте питання? Ми зібрали відповіді на найпоширеніші з них. 
+          Якщо не знайшли потрібного — телефонуйте, з радістю проконсультуємо!
+        </p>
+        <div class="faq-contact-card">
+          <div class="faq-contact-title">📞 Консультація безкоштовно</div>
+          <p class="faq-contact-text">Наш спеціаліст відповість на всі ваші запитання в зручний час.</p>
+          <a href="tel:+380671234567" class="faq-contact-phone">+38 (067) 123-45-67</a>
+        </div>
+      </div>
+
+      <!-- Accordion -->
+      <div class="accordion-list reveal reveal-delay-2" role="list" aria-label="Поширені запитання">
+
+        <div class="accordion-item" role="listitem" id="faq-1">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-body-1">
+            <span class="accordion-question">Скільки часу займає обклеювання авто плівкою?</span>
+            <div class="accordion-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="accordion-body" id="faq-body-1" role="region">
+            <p class="accordion-answer">
+              Зазвичай повне обклеювання автомобіля антигравійною плівкою PPF займає <strong>3–5 робочих днів</strong> 
+              залежно від розміру кузова та складності роботи. Обклеювання окремих зон (капот, дзеркала, пороги) 
+              можна виконати за 1 день. Ми повідомимо точні терміни після безкоштовного огляду.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item" role="listitem" id="faq-2">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-body-2">
+            <span class="accordion-question">Що краще: кераміка чи антигравійна плівка?</span>
+            <div class="accordion-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="accordion-body" id="faq-body-2" role="region">
+            <p class="accordion-answer">
+              Це різні види захисту, і ідеально поєднувати обидва. <strong>PPF-плівка</strong> — це фізичний захист від 
+              механічних пошкоджень (сколи, подряпини, гравій). <strong>Кераміка</strong> — хімічний захист від реагентів, 
+              УФ-опромінення та забруднень із відмінним гідрофобним ефектом. Найпопулярніше рішення — 
+              нанесення кераміки поверх PPF-плівки.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item" role="listitem" id="faq-3">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-body-3">
+            <span class="accordion-question">Як доглядати за авто після нанесення кераміки?</span>
+            <div class="accordion-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="accordion-body" id="faq-body-3" role="region">
+            <p class="accordion-answer">
+              Перші <strong>7 днів</strong> після нанесення уникати мийки, дощу та вологи. Після цього — 
+              тільки безконтактна або ручна мийка з нейтральними шампунями (pH 6–8). 
+              Уникати автоматичних щіткових моєк. Раз на рік рекомендуємо нанесення <em>maintenance coat</em> 
+              для підтримки захисних властивостей. Ми надаємо детальну інструкцію при видачі авто.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item" role="listitem" id="faq-4">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-body-4">
+            <span class="accordion-question">Чи надаєте ви гарантію на роботу?</span>
+            <div class="accordion-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="accordion-body" id="faq-body-4" role="region">
+            <p class="accordion-answer">
+              Так, ми надаємо <strong>офіційну письмову гарантію</strong> на всі послуги. Термін гарантії залежить від 
+              матеріалу: кераміка — до <strong>5 років</strong>, PPF-плівка преміум-класу — до <strong>10 років</strong>, 
+              полірування — 6–12 місяців. У гарантійний період безкоштовно усуваємо будь-які 
+              дефекти, що виникли з нашої вини.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item" role="listitem" id="faq-5">
+          <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-body-5">
+            <span class="accordion-question">Чи можна нанести кераміку на нове авто?</span>
+            <div class="accordion-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+          </button>
+          <div class="accordion-body" id="faq-body-5" role="region">
+            <p class="accordion-answer">
+              Так, і це найкращий час! Навіть нові автомобілі з салону можуть мати незначні транспортні 
+              подряпини та голограми. Ми проводимо <strong>light correction polish</strong> та наносимо кераміку — 
+              ваше авто матиме захист з першого дня і збереже заводський вигляд на роки вперед.
+            </p>
+          </div>
+        </div>
+
+      </div><!-- /accordion-list -->
+    </div><!-- /faq-inner -->
+  </div>
+</section>
+
+<!-- ============================================================
+     PARTNERS / BRANDS
+     ============================================================ -->
+<section class="partners" id="partners" aria-labelledby="partners-heading">
+  <div class="container">
+    <div class="partners-header reveal">
+      <div class="section-label">Наші партнери</div>
+      <h2 class="section-title" id="partners-heading">Бренди, яким ми<br /><span>довіряємо</span></h2>
+    </div>
+
+    <div class="partners-grid">
+
+      <div class="partner-card reveal reveal-delay-1" id="partner-suntek">
+        <div class="partner-logo-text">SunTek</div>
+        <div class="partner-category">PPF Films</div>
+      </div>
+
+      <div class="partner-card reveal reveal-delay-2" id="partner-llumar">
+        <div class="partner-logo-text">LLumar</div>
+        <div class="partner-category">Window Tint &amp; PPF</div>
+      </div>
+
+      <div class="partner-card reveal reveal-delay-3" id="partner-gyeon">
+        <div class="partner-logo-text">Gyeon</div>
+        <div class="partner-category">Ceramic Coatings</div>
+      </div>
+
+      <div class="partner-card reveal reveal-delay-4" id="partner-rupes">
+        <div class="partner-logo-text">RUPES</div>
+        <div class="partner-category">Polishing Equipment</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer" id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <a href="#" class="logo" aria-label="CrystalAuto Detailing — на початок сторінки">
+          <div class="logo-icon" aria-hidden="true">CA</div>
+          <div class="logo-text">
+            <strong>CrystalAuto</strong>
+            <span>Detailing Studio</span>
+          </div>
+        </a>
+        <p>
+          Студія преміум-детейлінгу та реставрації автомобілів. 
+          З 2015 року ми захищаємо ваш автомобіль і зберігаємо його цінність. 
+          Ваш автомобіль заслуговує на найкраще.
+        </p>
+        <div class="footer-socials" aria-label="Соціальні мережі">
+          <!-- Instagram -->
+          <a href="#" class="social-btn" aria-label="Instagram CrystalAuto" id="social-instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+            </svg>
+          </a>
+          <!-- TikTok -->
+          <a href="#" class="social-btn" aria-label="TikTok CrystalAuto" id="social-tiktok">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.69a8.17 8.17 0 004.77 1.52V7.76a4.85 4.85 0 01-1-.07z"/>
+            </svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" class="social-btn" aria-label="YouTube CrystalAuto" id="social-youtube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M22.54 6.42A2.78 2.78 0 0020.59 4.5C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.92A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.5C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.92A29 29 0 0023 12a29 29 0 00-.46-5.58z"/>
+              <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Services Column -->
+      <div class="footer-col">
+        <h3 class="footer-col-title">Послуги</h3>
+        <ul>
+          <li><a href="#services">Керамічні покриття</a></li>
+          <li><a href="#services">PPF антигравійна плівка</a></li>
+          <li><a href="#services">Професійне полірування</a></li>
+          <li><a href="#services">Хімчистка салону</a></li>
+          <li><a href="#services">Тонування скла</a></li>
+          <li><a href="#services">Реставрація фар</a></li>
+        </ul>
+      </div>
+
+      <!-- Company Column -->
+      <div class="footer-col">
+        <h3 class="footer-col-title">Компанія</h3>
+        <ul>
+          <li><a href="#why-us">Про нас</a></li>
+          <li><a href="#process">Наші роботи</a></li>
+          <li><a href="#partners">Партнери</a></li>
+          <li><a href="#faq">Блог / FAQ</a></li>
+          <li><a href="#footer">Контакти</a></li>
+          <li><a href="#">Вакансії</a></li>
+        </ul>
+
+        <!-- Schedule -->
+        <div class="footer-schedule" aria-label="Графік роботи">
+          <div class="footer-schedule-row">
+            <span>Пн–Пт</span><span>09:00 – 20:00</span>
+          </div>
+          <div class="footer-schedule-row">
+            <span>Субота</span><span>10:00 – 18:00</span>
+          </div>
+          <div class="footer-schedule-row">
+            <span>Неділя</span><span>Вихідний</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contacts Column -->
+      <div class="footer-col">
+        <h3 class="footer-col-title">Контакти</h3>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="footer-contact-text">
+            <strong>Адреса студії</strong>
+            <span>вул. Автомобільна, 15, Київ</span>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div class="footer-contact-text">
+            <strong>Телефон</strong>
+            <span><a href="tel:+380671234567" style="color:inherit">+38 (067) 123-45-67</a></span>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="footer-contact-text">
+            <strong>Email</strong>
+            <span><a href="mailto:info@crystalauto.ua" style="color:inherit">info@crystalauto.ua</a></span>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /footer-grid -->
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 CrystalAuto Detailing Studio. Всі права захищені.</p>
+      <nav class="footer-links" aria-label="Юридичні посилання">
+        <a href="#">Політика конфіденційності</a>
+        <a href="#">Умови використання</a>
+        <a href="#">Карта сайту</a>
+      </nav>
+    </div>
+
+  </div><!-- /container -->
+</footer>
+
+<!-- ============================================================
+     SCRIPTS
+     ============================================================ -->
+<!-- Swiper JS CDN -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- Main JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
